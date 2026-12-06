@@ -8,14 +8,15 @@ The program accepts a DNA sequence in FASTA format and provides a simple menu to
 
 ```text
 Codon-Translator-Dna-Analyzer/
-├── main.c
-├── Project_Report.pdf
-└── README.md
+├── Project_Report.pdf 
+├── README.md
+└── main.c
 ```
 
-- **`main.c`** — C source code for the DNA sequence analyzer and codon translator.
 - **`Project_Report.pdf`** — Project report.
 - **`README.md`** — Project overview and instructions.
+- **`main.c`** — C source code for the DNA sequence analyzer and codon translator.
+
 
 ## Features
 
